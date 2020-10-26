@@ -24,30 +24,38 @@ OVP and Matlab/Simulink are executed in parallel on a Host PC. This can either b
 
 An example including the OffisSimLink bus peripheral model and its sources are available for download here. The example, as well as OffisSimLink are outcome of OFFIS research projects. The download is not to be mistaken for a product release. Its use is for publishing our concept only and supporting you with your own adaptations and development. OFFIS does not guarantee that the download will run out of the box on your system, will compile without modifications depending on your system or fulfills any standards of quality.
 
-# System Requirements
+## System Requirements
 
 The downloadable sources where developed on a Windows 7 system. It is assumed that you have [Open Virtual Platform](https://www.ovpworld.org/) and [Matlab/Simulink](https://de.mathworks.com/) installed correctly. The downloadable sources and makefiles will require (easy) modification according to your installation path and versions of these tools.
-Directory Structure
+
+## Directory Structure
 
 Please have a look at the following directory structure. You will be required to call “make” in several branches of the directory structure.
-EmbeddedApplication
 
-Contains the source code (main.c) of the embedded application to be executed on the instruction set simulator. This part resembles to the white box in Figure 2 being labeled “Hello.c”. Calling “make” will cross-compile the source and generate an ELF (OffisSimLinkDemo.elf). Cross-compilation requires that your OVP includes the ARM tool suite.
-MatlabSimulink
+### EmbeddedApplication
 
-Contains the demo Simulink model. It can be opened and modified using your installed Matlab/Simulink. “mySimulink.mdl” resembles to the green box within Figure 2.
-OVP/offis.ovpworld.org/peripheral/OffisSimLink/1.0/semihost
+Contains the source code (main.c) of the embedded application to be executed on the instruction set simulator. This part resembles to the white box in Figure 2 being labeled “Hello.c”. Calling “make” will cross-compile the source and generate an ELF (OffisSimLinkDemo.elf). Cross-compilation requires that your [Open Virtual Platform](https://www.ovpworld.org/) includes the ARM tool suite.
+
+### MatlabSimulink
+
+Contains the demo Simulink model. It can be opened and modified using your installed [Matlab/Simulink](https://de.mathworks.com/). “mySimulink.mdl” resembles to the green box within Figure 2.
+
+### OVP/offis.ovpworld.org/peripheral/OffisSimLink/1.0/semihost
 
 Contains the source code for the “Semihost.dll” as shown in Figure 2. Calling “make” will generate the “model.dll”. You will need to modify the file “Makefile” according to your tool installation paths.
-OVP/offis.ovpworld.org/peripheral/OffisSimLink/1.0
+
+### OVP/offis.ovpworld.org/peripheral/OffisSimLink/1.0
 
 Contains the source code for the OVP bus peripheral model (OffisSimLink (x86 ISS)) as shown in Figure 2. Calling “make” will generate the “pse.pse” which will be included by the OVP system on chip simulation.
-OVP
+
+### OVP
 
 Contains the source code for the OVP Model (compare with Figure 2). The example “platform.c” contains the instances of one ARM instruction set simulator that will execute the “OffisSimLinkDemo.elf” of the directory “EmbeddedApplication” and one instance of OffissimLink (“pse.pse” of previously mentioned directory). Calling “make” will generate the executable “offisVP.exe”.
-Starting the Example
+
+##Starting the Example
 
 Calling “offisVP.exe” in the directory “OVP” will initialize the example platform by loading the ELF into the instruction set simulator, starting Matlab and opening the Simulink model. You will experience an “embedded SW for-loop” incrementing actuator values in Simulink. Simulink increments these actuator values after which they are read back by the embedded SW. This demonstrates both directions of data transmission.
-Acknowledgements
 
-OFFIS acknowledges the support by the 7th Framework Program ICT-4-5.1 for Personal Health Systems of the European Community (grant agreement: 248261) for the Nephron+ project for which the OfisSimLink peripheral was implemented. In the same context OFFIS has to recognize the willingness of Imperas to provide the OVPsim environment under a research license.
+# Acknowledgements
+
+OFFIS acknowledges the support by the 7th Framework Program ICT-4-5.1 for Personal Health Systems of the European Community (grant agreement: 248261) for the [Nephron+](https://nephronplus.eu/) project for which the OfisSimLink peripheral was implemented. In the same context OFFIS has to recognize the willingness of [Imperas](www.imperas.com) to provide the OVPsim environment under a research license.
