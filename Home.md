@@ -30,11 +30,11 @@ The downloadable sources where developed on a Windows 7 system. It is assumed th
 
 ## Directory Structure
 
-Please have a look at the following directory structure. You will be required to call “make” in several branches of the directory structure.
+Please have a look at the following directory structure. You will be required to call “_**make**_” in several branches of the directory structure.
 
 ### EmbeddedApplication
 
-Contains the source code (main.c) of the embedded application to be executed on the instruction set simulator. This part resembles to the white box in Figure 2 being labeled “Hello.c”. Calling “make” will cross-compile the source and generate an ELF (OffisSimLinkDemo.elf). Cross-compilation requires that your [Open Virtual Platform](https://www.ovpworld.org/) includes the ARM tool suite.
+Contains the source code (main.c) of the embedded application to be executed on the instruction set simulator. This part resembles to the white box in Figure 2 being labeled “Hello.c”. Calling “_**make**_” will cross-compile the source and generate an ELF (OffisSimLinkDemo.elf). Cross-compilation requires that your [Open Virtual Platform](https://www.ovpworld.org/) includes the ARM tool suite.
 
 ### MatlabSimulink
 
@@ -46,7 +46,7 @@ Contains the source code for the “Semihost.dll” as shown in Figure 2. Callin
 
 ### OVP/offis.ovpworld.org/peripheral/OffisSimLink/1.0
 
-Contains the source code for the OVP bus peripheral model (OffisSimLink (x86 ISS)) as shown in Figure 2. Calling “make” will generate the “pse.pse” which will be included by the OVP system on chip simulation.
+Contains the source code for the OVP bus peripheral model (OffisSimLink (x86 ISS)) as shown in Figure 2. Calling “_**make**_” will generate the “pse.pse” which will be included by the OVP system on chip simulation.
 
 ### OVP
 
