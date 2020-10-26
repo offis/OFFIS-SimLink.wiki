@@ -19,12 +19,14 @@ The implementation we present enables a methodology called virtual platform in t
 _**Figure 2: OVP-Simulink co-simulation architecture.**_
 
 OVP and Matlab/Simulink are executed in parallel on a Host PC. This can either be one or two individual machines connected via network. OffisSimLink occupies address space in the OVP simulated system on chip. Any read/write transaction to this address space on the bus is forwarded to Matlab/Simulink using Mathworks engine.h API which was used to implement a semihost.dll for data exchange. Both simulations run in parallel and synchronize every defined time period. Matlab/Simulink automatically STOPs when it reaches a synchronization point and will be continued by OffisSimLink after synchronization. The advantage of this synchronization scheme is the full parallel execution of both simulators which delivers best simulation performance in comparison to a mutual exclusive approach. The disadvantage is a loss in simulation accuracy since changes in one of the simulations will be available in the other only every synchronization interval. Since this interval is configurable the disadvantage can be minimized to a tolerable influence on the simulation results depending on the simulation use case.
-Example
+
+# Example
 
 An example including the OffisSimLink bus peripheral model and its sources are available for download here. The example, as well as OffisSimLink are outcome of OFFIS research projects. The download is not to be mistaken for a product release. Its use is for publishing our concept only and supporting you with your own adaptations and development. OFFIS does not guarantee that the download will run out of the box on your system, will compile without modifications depending on your system or fulfills any standards of quality.
-System Requirements
 
-The downloadable sources where developed on a Windows 7 system. It is assumed that you have OVP and Matlab/Simulink installed correctly. The downloadable sources and makefiles will require (easy) modification according to your installation path and versions of these tools.
+# System Requirements
+
+The downloadable sources where developed on a Windows 7 system. It is assumed that you have [Open Virtual Platform](https://www.ovpworld.org/) and [Matlab/Simulink](https://de.mathworks.com/) installed correctly. The downloadable sources and makefiles will require (easy) modification according to your installation path and versions of these tools.
 Directory Structure
 
 Please have a look at the following directory structure. You will be required to call “make” in several branches of the directory structure.
