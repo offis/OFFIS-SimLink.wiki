@@ -9,7 +9,7 @@ The development of personal computer SW is a task that can be completely handled
 
 # Technology
 
-[[/offis/OFFIS-SimLink/master/images/Fig01_virtual_prototype_in_the_loop_simulation.png |Virtual prototype in the loop simulation]]
+[[https://github.com/offis/OFFIS-SimLink/blob/master/images/Fig01_virtual_prototype_in_the_loop_simulation.png|Virtual prototype in the loop simulation]]
 
 Figure 1: Virtual prototype in the loop simulation.
 
