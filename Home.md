@@ -58,4 +58,4 @@ Calling “offisVP.exe” in the directory “OVP” will initialize the example
 
 # Acknowledgements
 
-OFFIS acknowledges the support by the 7th Framework Program ICT-4-5.1 for Personal Health Systems of the European Community (grant agreement: 248261) for the [Nephron+](https://nephronplus.eu/) project for which the OfisSimLink peripheral was implemented. In the same context OFFIS has to recognize the willingness of [Imperas](www.imperas.com) to provide the OVPsim environment under a research license.
+OFFIS acknowledges the support by the 7th Framework Program ICT-4-5.1 for Personal Health Systems of the European Community (grant agreement: 248261) for the [Nephron+](https://nephronplus.eu/) project for which the OfisSimLink peripheral was implemented. In the same context OFFIS has to recognize the willingness of [Imperas](https://www.imperas.com) to provide the OVPsim environment under a research license.
